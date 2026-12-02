@@ -1,17 +1,17 @@
 {
-  "version": "2.1.0",
+  "version": "2.1.1",
   "sources": {
     "x86_64-linux": {
-      "url": "https://releases.hashicorp.com/consul/2.1.0/consul_2.1.0_linux_amd64.zip",
-      "hash": "sha256-Skq0oVUgap8AEPRMo34BKChl++79oAsExnri4Ob2ad0="
+      "url": "https://releases.hashicorp.com/consul/2.1.1/consul_2.1.1_linux_amd64.zip",
+      "hash": "sha256-LG/VJPA2F5Y0g73Ywp1l5n5wmeuEx04RLURZbrKrfSE="
     },
     "aarch64-linux": {
-      "url": "https://releases.hashicorp.com/consul/2.1.0/consul_2.1.0_linux_arm64.zip",
-      "hash": "sha256-z4+keGrGDEqRwFE+2BXUKsIaAuCWw6naGPNDqNqZ3rI="
+      "url": "https://releases.hashicorp.com/consul/2.1.1/consul_2.1.1_linux_arm64.zip",
+      "hash": "sha256-fqCh03f4DLJxInAyucubwSsJErtt538axzdYSdzpiDo="
     },
     "aarch64-darwin": {
-      "url": "https://releases.hashicorp.com/consul/2.1.0/consul_2.1.0_darwin_arm64.zip",
-      "hash": "sha256-KGUQ96gfqcEif0lCQDkwkeQOl2J7Gho2sKi4mmbT594="
+      "url": "https://releases.hashicorp.com/consul/2.1.1/consul_2.1.1_darwin_arm64.zip",
+      "hash": "sha256-hPKSm1mBSZsrQBQJwexEvqE1AFaNFVoimFPc9qg8dCc="
     }
   }
 }
