@@ -1,17 +1,17 @@
 {
-  "version": "26.4.1",
+  "version": "26.4.2",
   "sources": {
     "x86_64-linux": {
-      "url": "https://binaries.cockroachdb.com/cockroach-v26.4.1.linux-amd64.tgz",
-      "hash": "sha256-85VcUeo6/hUhxGTVJesBVA44ep+xElXduMWxthX9A3I="
+      "url": "https://binaries.cockroachdb.com/cockroach-v26.4.2.linux-amd64.tgz",
+      "hash": "sha256-fY4TfxbYWErFu+0B0uC/mgfzzA8w0Ibk5bKF81mViEA="
     },
     "aarch64-linux": {
-      "url": "https://binaries.cockroachdb.com/cockroach-v26.4.1.linux-arm64.tgz",
-      "hash": "sha256-zI/m5/0V6pT0oZ7OT4lPPcpGvGRUQANa1m5zjAFxJE8="
+      "url": "https://binaries.cockroachdb.com/cockroach-v26.4.2.linux-arm64.tgz",
+      "hash": "sha256-oBmAgJV8w5uqzM9My6xbTh5tJ2q6VH4Al++TfBfQMc4="
     },
     "aarch64-darwin": {
-      "url": "https://binaries.cockroachdb.com/cockroach-v26.4.1.darwin-11.0-arm64.tgz",
-      "hash": "sha256-WPTtVtJ+x5swgjwmkm+TMiHVCNixBjqIszYLcpsBCDc="
+      "url": "https://binaries.cockroachdb.com/cockroach-v26.4.2.darwin-11.0-arm64.tgz",
+      "hash": "sha256-jnJyWQS6PtGAYP9VLVRHMYpattvC9uUwY92y13xwZdQ="
     }
   }
 }
