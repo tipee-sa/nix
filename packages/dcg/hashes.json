@@ -1,17 +1,17 @@
 {
-  "version": "0.17.2",
+  "version": "0.18.1",
   "sources": {
     "x86_64-linux": {
-      "url": "https://github.com/Dicklesworthstone/destructive_command_guard/releases/download/v0.17.2/dcg-x86_64-unknown-linux-musl.tar.xz",
-      "hash": "sha256-qPLLtzUcHlZ84TgUhtaQrFt8gSPgeY28qDJTh2t0qlI="
+      "url": "https://github.com/Dicklesworthstone/destructive_command_guard/releases/download/v0.18.1/dcg-x86_64-unknown-linux-musl.tar.xz",
+      "hash": "sha256-7BTszyryM2DhEpfaAqASJenMSwT66M70C7toJqxj8PE="
     },
     "aarch64-linux": {
-      "url": "https://github.com/Dicklesworthstone/destructive_command_guard/releases/download/v0.17.2/dcg-aarch64-unknown-linux-gnu.tar.xz",
-      "hash": "sha256-9COI4txd1FtSA/dCjEM+820gqtXDb4GjTSBaw9CGcTA="
+      "url": "https://github.com/Dicklesworthstone/destructive_command_guard/releases/download/v0.18.1/dcg-aarch64-unknown-linux-gnu.tar.xz",
+      "hash": "sha256-djuKntmn9m/jWvbBXI6GbQG35QehcHossZ2lp+BoP88="
     },
     "aarch64-darwin": {
-      "url": "https://github.com/Dicklesworthstone/destructive_command_guard/releases/download/v0.17.2/dcg-aarch64-apple-darwin.tar.xz",
-      "hash": "sha256-SR0W9lviShx+ArpEksb1JHEHj5xACJTxaK943TM1+is="
+      "url": "https://github.com/Dicklesworthstone/destructive_command_guard/releases/download/v0.18.1/dcg-aarch64-apple-darwin.tar.xz",
+      "hash": "sha256-WqX8j5cjWYSy0t3fdCrxIDyPOQJabbDzsTScLezueco="
     }
   }
 }
