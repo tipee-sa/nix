@@ -1,13 +1,13 @@
 {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "sources": {
     "x86_64-linux": {
-      "url": "https://molt.cockroachdb.com/molt/cli/molt-1.5.0.linux-amd64.tgz",
-      "hash": "sha256-VY3VSGW5aRZ2sJKQT3/v8EMn/8ZSoN4PJARznzqFZD0="
+      "url": "https://molt.cockroachdb.com/molt/cli/molt-1.6.0.linux-amd64.tgz",
+      "hash": "sha256-MRKJ0aORQonk+0XbFQ4QEB8GpVAt6d3nccQ/Hnf1/1U="
     },
     "aarch64-linux": {
-      "url": "https://molt.cockroachdb.com/molt/cli/molt-1.5.0.linux-arm64.tgz",
-      "hash": "sha256-fvB/Sm4B1cI9TExEs8f4Oj4WlwC1gcRZP81zWDWDJdc="
+      "url": "https://molt.cockroachdb.com/molt/cli/molt-1.6.0.linux-arm64.tgz",
+      "hash": "sha256-O7b6sDRHtVf33hDir81kf5ONtTLTyehdiYXJSDQePig="
     }
   }
 }
